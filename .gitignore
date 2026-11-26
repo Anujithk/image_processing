@@ -1,0 +1,12 @@
+/target
+/backend/target
+/frontend/node_modules
+/frontend/dist
+/storage/originals/*
+/storage/thumbnails/*
+/storage/db/*
+!/storage/originals/.gitkeep
+!/storage/thumbnails/.gitkeep
+!/storage/db/.gitkeep
+.env
+*.log
